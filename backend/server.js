@@ -11,9 +11,9 @@ app.use(cors());   //gets rid of cross origin errors
 
 
 //connect to mongoDB database
-const mongoDBUsername = "Kishalan";
-const mongoDBPassword = "LI2OLGgOGCFeh5qu";
-const databaseName = "IBPE-Tokenizer"
+const mongoDBUsername = 
+const mongoDBPassword = 
+const databaseName = 
 const dbURI = `mongodb+srv://${mongoDBUsername}:${mongoDBPassword}@ibpe-tokenizer.rdwqw.mongodb.net/${databaseName}?retryWrites=true&w=majority&appName=IBPE-Tokenizer`;
 
 mongoose.connect(dbURI)
